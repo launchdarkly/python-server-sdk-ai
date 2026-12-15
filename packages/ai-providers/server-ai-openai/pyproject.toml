@@ -28,7 +28,7 @@ dependencies = [
 agents = ["openai-agents>=0.0.1"]
 
 [project.urls]
-Homepage = "https://docs.launchdarkly.com/sdk/ai/python"
+Homepage = "https://launchdarkly.com/docs/sdk/ai/python?utm_source=pypi&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=python_ai_sdk&utm_content=python_server_sdk_ai_pypi"
 Repository = "https://github.com/launchdarkly/python-server-sdk-ai"
 
 [dependency-groups]

@@ -419,4 +419,4 @@ All notable changes to the LaunchDarkly Python AI package will be documented in 
 
 ## [0.1.0](https://github.com/launchdarkly/python-server-sdk-ai/compare/v0.1.0...0.1.0) (2024-11-08)
 
-Initial release of the LaunchDarkly Python AI package. To learn more about the LaunchDarkly Python AI SDK, see the [Python AI SDK documentation](https://docs.launchdarkly.com/sdk/ai/python).
+Initial release of the LaunchDarkly Python AI package. To learn more about the LaunchDarkly Python AI SDK, see the [Python AI SDK documentation](https://launchdarkly.com/docs/sdk/ai/python?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=python_ai_sdk&utm_content=python_server_sdk_ai_changelog).

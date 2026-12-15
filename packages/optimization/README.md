@@ -13,7 +13,7 @@ This package provides helpers for running iterative AI prompt optimization workf
 ## Requirements
 
 - Python `>=3.9`
-- A configured [LaunchDarkly server-side SDK](https://docs.launchdarkly.com/sdk/server-side/python) client
+- A configured [LaunchDarkly server-side SDK](https://launchdarkly.com/docs/sdk/server-side/python?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=python_ai_sdk&utm_content=python_server_sdk_ai_readme) client
 - The [LaunchDarkly AI package](https://pypi.org/project/launchdarkly-server-sdk-ai/) (`launchdarkly-server-sdk-ai>=0.16.0`) — pulled in automatically as a dependency
 - **`LAUNCHDARKLY_API_KEY` environment variable** — required only when using `auto_commit=True` or `optimize_from_config`. Not needed for basic `optimize_from_options` runs without auto-commit.
 
